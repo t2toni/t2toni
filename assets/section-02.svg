@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 46" width="960" height="46" role="img" aria-label="02 Selected Works">
+  <rect x="0.75" y="0.75" width="958.5" height="44.5" rx="8" fill="#090B10" stroke="#1E2532" stroke-width="1"/>
+  <rect x="14" y="12" width="38" height="22" rx="4" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <text x="33" y="27" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" fill="#38BDF8">02</text>
+  <text x="66" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1.6" fill="#F4F7FB">SELECTED WORKS</text>
+  <line x1="252" y1="23" x2="695" y2="23" stroke="#1E2532" stroke-width="1"/>
+  <text x="942" y="27" text-anchor="end" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" letter-spacing="1.8" fill="#64748B">SHIPPED SYSTEMS · 11 REPOS</text>
+</svg>
