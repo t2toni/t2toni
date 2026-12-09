@@ -1,6 +1,6 @@
 <div align="center">
 
-# ANTONY ASWIN DINESH
+# ANTONY ASWIN DENISH
 
 **Python Developer | Software Developer | Automation Enthusiast**
 
