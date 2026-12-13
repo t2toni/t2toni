@@ -23,18 +23,18 @@
 <tr>
 <td width="60%" valign="top">
 
-I am a **B.Sc. Computer Science** graduate building end-to-end software across **mobile telemetry**, **Linux audio/video engines**, **computer-vision automation**, **desktop tooling**, and **embedded hardware**.
+I am a **B.Sc. Computer Science** graduate and systems-oriented developer building reliable software across **Python backend automation**, **relational SQL data modeling**, **security-aware access controls**, **computer-vision signal extraction**, and **Linux/Android systems**.
 
-My primary environment is **Garuda / Arch Linux**—focusing on deterministic architectures, native execution speed (`C++17`, `Kotlin`, `Python`), offline-first reliability, and interfaces built with restraint.
+My primary environment is **Garuda / Arch Linux**—focusing on deterministic rule engines, transactional data integrity (`Python`, `SQL`, `SQLAlchemy 2.0`, `PostgreSQL`, `SQLite`), automated verification (`pytest`), and analytical problem-solving built with restraint.
 
 </td>
 <td width="40%" valign="top">
 
 <sub>`PROFILE SPECIFICATION`</sub><br /><br />
 **Environment** &nbsp;·&nbsp; Garuda / Arch Linux<br />
-**Focus** &nbsp;·&nbsp; Systems · Android · CV · IoT<br />
-**Core Stack** &nbsp;·&nbsp; Python · Kotlin · C++17<br />
-**Availability** &nbsp;·&nbsp; Open to Software Roles
+**Focus** &nbsp;·&nbsp; Python · SQL · Security · Systems<br />
+**Core Stack** &nbsp;·&nbsp; Python · SQL · TypeScript · Kotlin · C++17<br />
+**Availability** &nbsp;·&nbsp; Open to Backend &amp; Analytics Eng Roles
 
 </td>
 </tr>
@@ -48,12 +48,38 @@ My primary environment is **Garuda / Arch Linux**—focusing on deterministic ar
 
 <br />
 
+<!-- FLAGSHIP 00: PYTHON, SQL & TRANSACTIONAL INTEGRITY SPOTLIGHT -->
+<table>
+<tr>
+<td width="48%" valign="middle">
+  <a href="https://github.com/t2toni/member-pulse-scheduler">
+    <img src="https://raw.githubusercontent.com/t2toni/member-pulse-scheduler/main/docs/screenshots/admin_console.png" width="100%" alt="Member Pulse Scheduler Admin Console" />
+  </a>
+</td>
+<td width="52%" valign="middle">
+
+<sub>`01 · PYTHON · SQLALCHEMY 2.0 · TRANSACTIONAL OUTBOX`</sub>
+
+### Member Pulse Scheduler
+
+Persistent Python automation and adaptive rule-evaluation backend built with **FastAPI**, **SQLAlchemy 2.0**, **Alembic**, and **APScheduler**. Features a 12-table normalized relational schema, Transactional Outbox idempotency with `FOR UPDATE SKIP LOCKED` / SQLite atomic leases, constant-time API key verification (`hmac.compare_digest`), PII-redacted `AuditLog` trails, and a 19-test `pytest` suite.
+
+`Python` · `SQL` · `FastAPI` · `SQLAlchemy 2.0` · `Alembic` · `SQLite / PostgreSQL` · `pytest`
+
+**[View Repository →](https://github.com/t2toni/member-pulse-scheduler)**
+
+</td>
+</tr>
+</table>
+
+<br />
+
 <!-- FLAGSHIP 01: ASYMMETRIC HERO SPLIT (PORTRAIT MOBILE SHOWCASE) -->
 <table>
 <tr>
 <td width="54%" valign="middle">
 
-<sub>`01 · ANDROID · COMPUTER VISION · RELEASE v1.0.0`</sub>
+<sub>`02 · ANDROID · COMPUTER VISION · RELEASE v1.0.0`</sub>
 
 ### SheetSnap
 
@@ -87,7 +113,7 @@ A 100% offline Android document-to-spreadsheet scanner. Captures printed or stru
   <img src="https://raw.githubusercontent.com/t2toni/Garuda-Stream-Hub/main/assets/screenshots/dashboard_ui.jpg" width="100%" alt="Garuda Stream Hub Dashboard" />
 </a>
 
-<sub>`02 · LINUX DESKTOP · A/V ENGINE · v1.0.1`</sub>
+<sub>`03 · LINUX DESKTOP · A/V ENGINE · v1.0.1`</sub>
 
 ### Garuda Stream Hub
 
@@ -104,7 +130,7 @@ One-tap low-latency mobile streaming and multi-track recording suite for **Garud
   <img src="https://raw.githubusercontent.com/t2toni/GAME-CORE-ANTOS/main/docs/screenshots/dashboard_home.jpg" width="100%" alt="ANTOS Gaming Core Dashboard" />
 </a>
 
-<sub>`03 · ANDROID · SYSTEMS TELEMETRY · v1.0.0`</sub>
+<sub>`04 · ANDROID · SYSTEMS TELEMETRY · v1.0.0`</sub>
 
 ### ANTOS Gaming Core
 
@@ -130,13 +156,13 @@ Non-root Android gaming overlay and performance HUD engineered with **Kotlin** a
 </td>
 <td width="52%" valign="middle">
 
-<sub>`04 · LINUX DESKTOP · AUTOMATION SUITE`</sub>
+<sub>`05 · LINUX DESKTOP · ACCESS AUDITING &amp; SYNC`</sub>
 
 ### T2 Discord Architect
 
-Full-scale desktop Discord server builder, permission auditor, and synchronization suite for Linux. Authors server topologies via a multiline `///` DSL, provides a drag-and-drop visual tree editor, deterministic prefix & emoji studios, Linux `keyring` Bot API authentication, and a 10-step deployment engine with snapshot rollback.
+Full-scale desktop Discord server builder, permission auditor, and synchronization suite for Linux. Authors server topologies via a multiline `///` DSL, audits effective guild permissions (`PermissionAudit`) to detect role-hierarchy blocks and admin lockout risks prior to deployment, isolates tokens in Linux `keyring`, and records 16-table SQLite before/after snapshots for non-destructive rollback (51 `pytest` tests).
 
-`Python` · `Shell` · `Discord Bot API` · `Linux Keyring` · `SQLite`
+`Python` · `SQLAlchemy` · `SQLite` · `Discord Bot API` · `Linux Keyring` · `pytest`
 
 **[View Repository →](https://github.com/t2toni/t2-discord-architect)**
 
@@ -151,13 +177,13 @@ Full-scale desktop Discord server builder, permission auditor, and synchronizati
 <tr>
 <td width="50%" valign="middle">
 
-<sub>`05 · AI · COMPUTER VISION AGENT`</sub>
+<sub>`06 · AI · COMPUTER VISION &amp; SPATIAL SCORING`</sub>
 
 ### RoboPlay
 
-Autonomous computer-vision and decision-planning agent built for mobile game UI testing and spatial scene analysis. Pairs real-time **OpenCV** and **YOLO / ONNX** detection with 2D spatial threat potential fields, 32-point tactical corridor pathfinding, and **ADB** execution inside a modular Finite State Machine.
+Autonomous computer-vision signal-extraction and decision-planning agent. Pairs **OpenCV** and **YOLO / ONNX** detection (`NMSBoxes` filtering) with vectorized NumPy 2D spatial threat potential fields, contour-based peak hazard extraction, multi-factor corridor risk scoring, and **ADB** execution inside a Finite State Machine with stuck-state recovery (`pytest`).
 
-`Python` · `OpenCV` · `YOLO / ONNX` · `NumPy` · `ADB` · `FSM`
+`Python` · `OpenCV` · `YOLO / ONNX` · `NumPy` · `ADB` · `FSM` · `pytest`
 
 **[View Repository →](https://github.com/t2toni/robo-play)**
 
@@ -184,7 +210,7 @@ Autonomous computer-vision and decision-planning agent built for mobile game UI 
 </td>
 <td width="54%" valign="middle">
 
-<sub>`06 · EMBEDDED IOT · FIRMWARE`</sub>
+<sub>`07 · EMBEDDED IOT · FIRMWARE`</sub>
 
 ### ESP32 SD Web Server (NAS)
 
@@ -200,13 +226,26 @@ Lightweight wireless Network Attached Storage built on **ESP32** (`PlatformIO` +
 
 <br />
 
-<!-- EXPANDABLE DIRECTORY FOR REMAINING 5 PUBLIC REPOSITORIES -->
+<!-- EXPANDABLE DIRECTORY FOR REMAINING PUBLIC REPOSITORIES -->
 <details>
-<summary><strong>Complete Repository Directory — 05 Additional Public Projects (Web, Network Mapping &amp; Discord Bots)</strong></summary>
+<summary><strong>Complete Repository Directory — 06 Additional Public Projects (Financial Ledger ERP, Web, Network Mapping &amp; Discord Bots)</strong></summary>
 
 <br />
 
 <table>
+<tr>
+<td width="32%" align="center" valign="middle">
+  <a href="https://github.com/t2toni/internal-erp">
+    <img src="https://raw.githubusercontent.com/t2toni/internal-erp/main/Screenshot_20261212_194727.png" width="100%" alt="Internal Business Management ERP" />
+  </a>
+</td>
+<td width="68%" valign="middle">
+  <sub>`08 · TYPESCRIPT · POSTGRESQL · FINANCIAL LEDGER &amp; RBAC`</sub><br />
+  <strong><a href="https://github.com/t2toni/internal-erp">Internal Business Management ERP</a></strong><br />
+  PostgreSQL + Prisma ERP featuring serialized customer/supplier financial ledgers with row-level locking (<code>SELECT ... FOR UPDATE</code>), transactional invoice reversal guards, Zod-validated CSV/XLSX ingestion, JWT auth, granular <code>module:action</code> RBAC, and audit logging.<br />
+  <code>TypeScript</code> · <code>Node.js</code> · <code>PostgreSQL</code> · <code>Prisma</code> · <code>JWT</code> · <code>Zod</code>
+</td>
+</tr>
 <tr>
 <td width="32%" align="center" valign="middle">
   <a href="https://github.com/t2toni/edp-vnc-campus-mapper">
@@ -214,7 +253,7 @@ Lightweight wireless Network Attached Storage built on **ESP32** (`PlatformIO` +
   </a>
 </td>
 <td width="68%" valign="middle">
-  <sub>`07 · WEB · INFRASTRUCTURE MAPPING`</sub><br />
+  <sub>`09 · WEB · INFRASTRUCTURE MAPPING`</sub><br />
   <strong><a href="https://github.com/t2toni/edp-vnc-campus-mapper">EDP VNC Campus Mapper</a></strong><br />
   Offline-first interactive campus hardware and VNC network location mapper featuring 20× cursor-centered zoom, draggable normalized pins, cluster spiderfying, IndexedDB persistence, and CSV/JSON backups.<br />
   <code>JavaScript</code> · <code>HTML5 / CSS3</code> · <code>IndexedDB</code> · <code>SVG</code>
@@ -227,7 +266,7 @@ Lightweight wireless Network Attached Storage built on **ESP32** (`PlatformIO` +
   </a>
 </td>
 <td width="68%" valign="middle">
-  <sub>`08 · FRONTEND · MULTI-PAGE WEB APP`</sub><br />
+  <sub>`10 · FRONTEND · MULTI-PAGE WEB APP`</sub><br />
   <strong><a href="https://github.com/t2toni/x-company-textile-website">X Company — Textile &amp; Melange Yarn Catalog</a></strong><br />
   Responsive React 19 + TypeScript + Vite 8 web showcase spanning 25+ routes, interactive carousels, a filterable 741-shade catalog, manufacturing walkthroughs, and quote inquiry modals.<br />
   <code>React 19</code> · <code>TypeScript</code> · <code>Vite 8</code> · <code>React Router</code> · <code>Bootstrap 5</code>
@@ -240,7 +279,7 @@ Lightweight wireless Network Attached Storage built on **ESP32** (`PlatformIO` +
   </a>
 </td>
 <td width="68%" valign="middle">
-  <sub>`09 · DEVELOPER TOOL · STANDALONE HTML`</sub><br />
+  <sub>`11 · DEVELOPER TOOL · STANDALONE HTML`</sub><br />
   <strong><a href="https://github.com/t2toni/slidgen">slidgen — Royal Slide Generator</a></strong><br />
   Zero-dependency split-screen presentation builder for Python teaching slides with live preview, built-in Python syntax highlighting, smart bullet formatting, and one-click standalone HTML export.<br />
   <code>HTML5</code> · <code>CSS3</code> · <code>JavaScript ES6+</code> · <code>Python</code>
@@ -253,7 +292,7 @@ Lightweight wireless Network Attached Storage built on **ESP32** (`PlatformIO` +
   </a>
 </td>
 <td width="68%" valign="middle">
-  <sub>`10 · NODE.JS · DISCORD VOICE AUTOMATION · ★ 3`</sub><br />
+  <sub>`12 · NODE.JS · DISCORD VOICE AUTOMATION · ★ 3`</sub><br />
   <strong><a href="https://github.com/t2toni/tempvc-discord">TempVC Discord</a></strong><br />
   Event-driven temporary voice channel provisioning engine built with Node.js, Discord.js v14, REST API v10, and LevelDB persistence—empowering room owners via a 12-action interactive UI control panel.<br />
   <code>JavaScript</code> · <code>Node.js</code> · <code>Discord.js v14</code> · <code>LevelDB</code>
@@ -266,9 +305,9 @@ Lightweight wireless Network Attached Storage built on **ESP32** (`PlatformIO` +
   </a>
 </td>
 <td width="68%" valign="middle">
-  <sub>`11 · PYTHON ASYNC · DISCORD PLATFORM · ★ 2`</sub><br />
+  <sub>`13 · PYTHON ASYNC · DISCORD PLATFORM · ★ 2`</sub><br />
   <strong><a href="https://github.com/t2toni/economy-banking-bot">Economy Banking Bot (T3)</a></strong><br />
-  Modular asynchronous Discord economy and gamification system powered by <code>discord.py</code> 2.0+, <code>SQLAlchemy 2.0</code> Async ORM, and <code>aiosqlite</code> with XP leveling, voice rewards, and timed role subscriptions.<br />
+  Modular asynchronous Discord economy system powered by <code>discord.py</code> 2.0+, <code>SQLAlchemy 2.0</code> Async ORM, and <code>aiosqlite</code> with 24h/48h streak tracking, timed role subscriptions, input boundary validation, and staff audit logging.<br />
   <code>Python</code> · <code>discord.py</code> · <code>SQLAlchemy 2.0</code> · <code>aiosqlite</code> · <code>asyncio</code>
 </td>
 </tr>
@@ -318,7 +357,7 @@ Lightweight wireless Network Attached Storage built on **ESP32** (`PlatformIO` +
 <img src="https://img.shields.io/badge/Node.js-0E1219?style=flat-square&logo=nodedotjs&logoColor=38BDF8" alt="Node.js" />
 <img src="https://img.shields.io/badge/SQLAlchemy-0E1219?style=flat-square&logo=sqlalchemy&logoColor=38BDF8" alt="SQLAlchemy" />
 
-`asyncio` · `discord.py` · `Discord.js v14` · `ESPAsyncWebServer` · `REST APIs`
+`FastAPI` · `asyncio` · `discord.py` · `Discord.js v14` · `RBAC / JWT` · `REST APIs`
 
 </td>
 <td width="50%" valign="top">
@@ -360,7 +399,7 @@ Lightweight wireless Network Attached Storage built on **ESP32** (`PlatformIO` +
 
 <img src="https://img.shields.io/badge/SQLite-0E1219?style=flat-square&logo=sqlite&logoColor=38BDF8" alt="SQLite" />
 
-`aiosqlite` · `LevelDB` · `IndexedDB` · `FAT32 / SPI Storage`
+`PostgreSQL` · `aiosqlite` · `Alembic` · `Prisma` · `LevelDB` · `IndexedDB`
 
 </td>
 <td width="50%" valign="top">
@@ -371,7 +410,7 @@ Lightweight wireless Network Attached Storage built on **ESP32** (`PlatformIO` +
 <img src="https://img.shields.io/badge/PlatformIO-0E1219?style=flat-square&logo=platformio&logoColor=38BDF8" alt="PlatformIO" />
 <img src="https://img.shields.io/badge/GitHub_Actions-0E1219?style=flat-square&logo=githubactions&logoColor=38BDF8" alt="GitHub Actions" />
 
-`Garuda / Arch` · `Git` · `Gradle` · `CMake / Make` · `Railway`
+`Garuda / Arch` · `pytest` · `Git` · `Gradle` · `CMake / Make` · `Railway`
 
 </td>
 </tr>
